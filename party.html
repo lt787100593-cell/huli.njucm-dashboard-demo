@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>南京中医药大学护理学院 - 党建引领专题</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard-wrapper">
+    <div class="dashboard">
+      <!-- 装饰圆环 -->
+      <div class="deco-ring deco-ring-1"></div>
+      <div class="deco-ring deco-ring-2"></div>
+
+      <!-- 模拟数据标注 -->
+      <div class="data-notice">* 页面数据为模拟数据，仅供原型演示</div>
+
+      <!-- ===== ① 顶部页头区 ===== -->
+      <header class="header">
+        <div class="header-left">
+          <div class="college-logo">
+            <svg viewBox="0 0 48 48" width="48" height="48">
+              <circle cx="24" cy="24" r="22" fill="none" stroke="#7DB7E8" stroke-width="1.5"/>
+              <text x="24" y="20" text-anchor="middle" fill="#E8F3FF" font-size="11" font-weight="600">护理</text>
+              <text x="24" y="34" text-anchor="middle" fill="#7DB7E8" font-size="8">学院</text>
+            </svg>
+          </div>
+          <div class="header-title-group">
+            <span class="college-name">南京中医药大学 · 护理学院</span>
+            <h1 class="main-title">党建引领 ｜ 党建工作专题</h1>
+          </div>
+        </div>
+        <div class="header-right">
+          <span class="datetime" id="datetime"></span>
+        </div>
+      </header>
+
+      <!-- ===== ② 核心指标区（8个KPI卡） ===== -->
+      <section class="kpi-section">
+        <div class="kpi-card glass-card fade-in">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+            </div>
+            <span class="label">党支部总数</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="12">0</span><span class="unit">个</span></div>
+          <div class="trend">教工4个 学生8个</div>
+        </div>
+
+        <div class="kpi-card glass-card fade-in fade-in-delay-1">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+            </div>
+            <span class="label">教工党支部</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="4">0</span><span class="unit">个</span></div>
+          <div class="trend">覆盖各学系</div>
+        </div>
+
+        <div class="kpi-card glass-card fade-in fade-in-delay-2">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+            </div>
+            <span class="label">学生党支部</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="8">0</span><span class="unit">个</span></div>
+          <div class="trend">本硕博全覆盖</div>
+        </div>
+
+        <div class="kpi-card glass-card fade-in fade-in-delay-3">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+            </div>
+            <span class="label">党员总数</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="286">0</span><span class="unit">人</span></div>
+          <div class="trend">教工52人 学生234人</div>
+        </div>
+
+        <div class="kpi-card glass-card fade-in fade-in-delay-4">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"/></svg>
+            </div>
+            <span class="label">主题党日开展</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="48">0</span><span class="unit">次</span></div>
+          <div class="trend">年度累计</div>
+        </div>
+
+        <div class="kpi-card glass-card fade-in fade-in-delay-5">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon icon-honor">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <span class="label">样板支部</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="2">0</span><span class="unit">个</span></div>
+          <div class="trend">国家级+省级</div>
+        </div>
+
+        <div class="kpi-card glass-card fade-in fade-in-delay-6">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon icon-honor">
+              <svg viewBox="0 0 24 24"><path d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94.63 1.5 1.98 2.63 3.61 2.96V19H7v2h10v-2h-4v-3.1c1.63-.33 2.98-1.46 3.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-2 2.82V7h2v1z"/></svg>
+            </div>
+            <span class="label">先进基层党组织</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="3">0</span><span class="unit">项</span></div>
+          <div class="trend">省级+校级荣誉</div>
+        </div>
+
+        <div class="kpi-card glass-card fade-in fade-in-delay-7">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon icon-honor">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+            </div>
+            <span class="label">最佳党日活动获奖</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="5">0</span><span class="unit">项</span></div>
+          <div class="trend">含省级1项</div>
+        </div>
+      </section>
+
+      <!-- ===== ③ 轮播主视觉区（400px） ===== -->
+      <section class="party-showcase">
+        <!-- 左侧：红心护航品牌 -->
+        <div class="showcase-left glass-card fade-in">
+          <div class="brand-badge">
+            <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+          </div>
+          <h3 class="brand-title">红心护航</h3>
+          <p class="brand-subtitle">杏林先锋</p>
+          <p class="brand-desc">以党建引领护理教育<br>以初心守护人民健康</p>
+          <div class="brand-tags">
+            <span class="brand-tag">样板支部</span>
+            <span class="brand-tag">思政示范</span>
+            <span class="brand-tag">志愿服务</span>
+            <span class="brand-tag">主题教育</span>
+            <span class="brand-tag">杏林先锋</span>
+          </div>
+        </div>
+
+        <!-- 中间：典型案例轮播 -->
+        <div class="showcase-center glass-card fade-in fade-in-delay-1">
+          <div class="carousel-header">
+            <h3 class="section-title">典型案例</h3>
+            <div class="carousel-controls">
+              <button class="carousel-btn" onclick="changeSlide(-1)">
+                <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+              </button>
+              <button class="carousel-btn" onclick="changeSlide(1)">
+                <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="carousel-track">
+            <div class="carousel-slide active">
+              <div class="slide-placeholder">
+                <svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+                <span>「杏林先锋」党员志愿服务进社区</span>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <div class="slide-placeholder">
+                <svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+                <span>「传承红色基因」主题党日活动</span>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <div class="slide-placeholder">
+                <svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+                <span>样板支部创建与培育工作</span>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <div class="slide-placeholder">
+                <svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+                <span>新生入党启蒙教育专题</span>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-footer">
+            <span class="slide-title">「杏林先锋」党员志愿服务进社区 — 年度3200人次，6项案例</span>
+            <div class="carousel-dots">
+              <span class="dot active" onclick="goToSlide(0)"></span>
+              <span class="dot" onclick="goToSlide(1)"></span>
+              <span class="dot" onclick="goToSlide(2)"></span>
+              <span class="dot" onclick="goToSlide(3)"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右侧：党建荣誉 -->
+        <div class="showcase-right glass-card fade-in fade-in-delay-2">
+          <h3 class="section-title">党建荣誉</h3>
+          <div class="honor-list">
+            <div class="honor-item">
+              <div class="honor-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <div class="honor-info">
+                <span class="honor-name">全国党建工作样板支部</span>
+                <span class="honor-year">2023年</span>
+              </div>
+            </div>
+            <div class="honor-item">
+              <div class="honor-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <div class="honor-info">
+                <span class="honor-name">江苏省先进基层党组织</span>
+                <span class="honor-year">2022年</span>
+              </div>
+            </div>
+            <div class="honor-item">
+              <div class="honor-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <div class="honor-info">
+                <span class="honor-name">江苏省最佳党日活动</span>
+                <span class="honor-year">2024年</span>
+              </div>
+            </div>
+            <div class="honor-item">
+              <div class="honor-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <div class="honor-info">
+                <span class="honor-name">校级党建工作标杆院系</span>
+                <span class="honor-year">2024年</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== ④ 数据展示区（340px） ===== -->
+      <section class="party-data">
+        <!-- 左侧：党员结构环图 -->
+        <div class="data-left glass-card fade-in">
+          <h3 class="card-title">党员结构</h3>
+          <div class="ring-chart">
+            <svg viewBox="0 0 200 200" class="ring-svg">
+              <circle cx="100" cy="100" r="70" fill="none" stroke="rgba(121,183,232,0.1)" stroke-width="24"/>
+              <circle cx="100" cy="100" r="70" fill="none" stroke="#2A8CCF" stroke-width="24"
+                stroke-dasharray="360.5 440" stroke-dashoffset="0" class="ring-segment"/>
+              <circle cx="100" cy="100" r="70" fill="none" stroke="#7DB7E8" stroke-width="24"
+                stroke-dasharray="79.5 440" stroke-dashoffset="-360.5" class="ring-segment"/>
+              <text x="100" y="92" text-anchor="middle" fill="#E8F3FF" font-size="28" font-weight="700">286</text>
+              <text x="100" y="115" text-anchor="middle" fill="#A9C6EA" font-size="12">党员总数</text>
+            </svg>
+          </div>
+          <div class="chart-legend">
+            <div class="legend-row">
+              <span class="legend-dot" style="background:#2A8CCF"></span>
+              <span class="legend-text">学生党员 234人</span>
+              <span class="legend-pct">81.8%</span>
+            </div>
+            <div class="legend-row">
+              <span class="legend-dot" style="background:#7DB7E8"></span>
+              <span class="legend-text">教工党员 52人</span>
+              <span class="legend-pct">18.2%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 中间：组织架构 + 特色标签 -->
+        <div class="data-center glass-card fade-in fade-in-delay-1">
+          <h3 class="card-title">组织架构</h3>
+          <div class="org-tree">
+            <div class="org-root">
+              <div class="root-node">
+                <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+                <span>院党委</span>
+              </div>
+            </div>
+            <div class="org-branches">
+              <div class="org-branch">
+                <div class="branch-header">教工党支部（4个）</div>
+                <div class="branch-items">
+                  <span class="branch-item">护理学系</span>
+                  <span class="branch-item">中医护理</span>
+                  <span class="branch-item">老年护理</span>
+                  <span class="branch-item">社区护理</span>
+                </div>
+              </div>
+              <div class="org-branch">
+                <div class="branch-header">学生党支部（8个）</div>
+                <div class="branch-items">
+                  <span class="branch-item">本科一支部</span>
+                  <span class="branch-item">本科二支部</span>
+                  <span class="branch-item">本科三支部</span>
+                  <span class="branch-item">本科四支部</span>
+                  <span class="branch-item">研究生一</span>
+                  <span class="branch-item">研究生二</span>
+                  <span class="branch-item">研究生三</span>
+                  <span class="branch-item">研究生四</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tags-bar">
+            <span class="tag-item highlight">样板支部创建</span>
+            <span class="tag-item">思政育人示范</span>
+            <span class="tag-item">志愿服务品牌</span>
+            <span class="tag-item">主题教育常态化</span>
+            <span class="tag-item tcm-tag-item">杏林先锋工程</span>
+            <span class="tag-item">红色教育</span>
+          </div>
+        </div>
+
+        <!-- 右侧：入党与服务 -->
+        <div class="data-right glass-card fade-in fade-in-delay-2">
+          <h3 class="card-title">入党与服务</h3>
+          <div class="service-grid">
+            <div class="service-item">
+              <div class="service-num" data-target="45">0</div>
+              <div class="service-label">年度发展党员</div>
+            </div>
+            <div class="service-item">
+              <div class="service-num" data-target="186">0</div>
+              <div class="service-label">入党申请人</div>
+            </div>
+            <div class="service-item">
+              <div class="service-num" data-target="3200">0</div>
+              <div class="service-label">志愿服务人次</div>
+            </div>
+            <div class="service-item">
+              <div class="service-num" data-target="6">0</div>
+              <div class="service-label">案例入选数</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== ⑤ 底部导航区 ===== -->
+      <nav class="bottom-nav">
+        <div class="nav-card glass-card fade-in nav-active">
+          <div class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+          </div>
+          <div class="nav-title">党建引领</div>
+          <div class="nav-desc">思政育人 · 组织建设</div>
+        </div>
+
+        <div class="nav-card glass-card fade-in fade-in-delay-1">
+          <div class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>
+          </div>
+          <div class="nav-title">教学建设</div>
+          <div class="nav-desc">课程体系 · 教学改革</div>
+        </div>
+
+        <div class="nav-card glass-card fade-in fade-in-delay-2">
+          <div class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          </div>
+          <div class="nav-title">育人成效</div>
+          <div class="nav-desc">学生成长 · 就业质量</div>
+        </div>
+
+        <div class="nav-card glass-card fade-in fade-in-delay-3">
+          <div class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="M7 11H5v2h2v-2zm12-4h-1V2h-2v2H8V2H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/></svg>
+          </div>
+          <div class="nav-title">科研创新</div>
+          <div class="nav-desc">项目成果 · 学术交流</div>
+        </div>
+
+        <div class="nav-card glass-card fade-in fade-in-delay-4">
+          <div class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+          </div>
+          <div class="nav-title">师资发展</div>
+          <div class="nav-desc">人才引培 · 团队建设</div>
+        </div>
+
+        <div class="nav-card glass-card fade-in fade-in-delay-5">
+          <div class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="M13 2v2h-2V2H9v2H7c-1.1 0-2 .9-2 2v3h2V6h2v3h2V6h2v3h2V6h2v3h2V6c0-1.1-.9-2-2-2h-2V2h-2zm6 9H5c-1.1 0-2 .9-2 2v7c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-7c0-1.1-.9-2-2-2zm-7 4h-2v-2h2v2zm4 0h-2v-2h2v2z"/></svg>
+          </div>
+          <div class="nav-title">实验教学品牌</div>
+          <div class="nav-desc">平台建设 · 实践创新</div>
+        </div>
+      </nav>
+
+      <!-- 返回总览页 -->
+      <a href="index.html" class="back-link">
+        <svg viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+        返回总览
+      </a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

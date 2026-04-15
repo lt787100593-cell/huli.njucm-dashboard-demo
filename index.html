@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>南京中医药大学护理学院 - 总览页</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard-wrapper">
+    <div class="dashboard">
+      <!-- 装饰圆环 -->
+      <div class="deco-ring deco-ring-1"></div>
+      <div class="deco-ring deco-ring-2"></div>
+
+      <!-- ===== ① 顶部页头区 ===== -->
+      <header class="header">
+        <div class="header-left">
+          <div class="college-logo">
+            <svg viewBox="0 0 48 48" width="48" height="48">
+              <circle cx="24" cy="24" r="22" fill="none" stroke="#7DB7E8" stroke-width="1.5"/>
+              <text x="24" y="20" text-anchor="middle" fill="#E8F3FF" font-size="11" font-weight="600">护理</text>
+              <text x="24" y="34" text-anchor="middle" fill="#7DB7E8" font-size="8">学院</text>
+            </svg>
+          </div>
+          <div class="header-title-group">
+            <span class="college-name">南京中医药大学 · 护理学院</span>
+            <h1 class="main-title">总览页 ｜ 学院发展与特色总览</h1>
+          </div>
+        </div>
+        <div class="header-right">
+          <span class="datetime" id="datetime"></span>
+        </div>
+      </header>
+
+      <!-- ===== ② 核心指标区（8个KPI卡） ===== -->
+      <section class="kpi-section">
+        <!-- KPI 1: 在校生总数 -->
+        <div class="kpi-card glass-card fade-in">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+            </div>
+            <span class="label">在校生总数</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="1295">0</span><span class="unit">人</span></div>
+          <div class="trend">本硕博合计</div>
+        </div>
+
+        <!-- KPI 2: 教职工总数 -->
+        <div class="kpi-card glass-card fade-in fade-in-delay-1">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+            </div>
+            <span class="label">教职工总数</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="78">0</span><span class="unit">人</span></div>
+          <div class="trend">专任教师57人</div>
+        </div>
+
+        <!-- KPI 3: 办学历程 -->
+        <div class="kpi-card glass-card fade-in fade-in-delay-2">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+            </div>
+            <span class="label">办学历程</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="40">0</span><span class="unit">年</span></div>
+          <div class="trend">始于1986年</div>
+        </div>
+
+        <!-- KPI 4: 教授副教授 -->
+        <div class="kpi-card glass-card fade-in fade-in-delay-3">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>
+            </div>
+            <span class="label">教授/副教授</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="35">0</span><span class="unit">人</span></div>
+          <div class="trend">教授7人 副教授28人</div>
+        </div>
+
+        <!-- KPI 5: 本科生 -->
+        <div class="kpi-card glass-card fade-in fade-in-delay-4">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
+            </div>
+            <span class="label">本科生</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="1015">0</span><span class="unit">人</span></div>
+          <div class="trend">占在校生78.4%</div>
+        </div>
+
+        <!-- KPI 6: 研究生 -->
+        <div class="kpi-card glass-card fade-in fade-in-delay-5">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>
+            </div>
+            <span class="label">研究生</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="280">0</span><span class="unit">人</span></div>
+          <div class="trend">硕士+博士</div>
+        </div>
+
+        <!-- KPI 7: 下设机构 -->
+        <div class="kpi-card glass-card fade-in fade-in-delay-6">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"/></svg>
+            </div>
+            <span class="label">下设机构</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="15">0</span><span class="unit">个</span></div>
+          <div class="trend">4学系8教研室2中心1所</div>
+        </div>
+
+        <!-- KPI 8: 高级职称占比 -->
+        <div class="kpi-card glass-card fade-in fade-in-delay-7">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <span class="label">高级职称占比</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="61.4" data-decimal="true">0</span><span class="unit">%</span></div>
+          <div class="trend">教授7人+副教授28人</div>
+        </div>
+      </section>
+
+      <!-- ===== ③ 主体三列区 ===== -->
+      <section class="main-content">
+
+        <!-- ===== 左列 24% ===== -->
+        <div class="left-column">
+          <!-- 时间轴卡片 -->
+          <div class="timeline-card glass-card fade-in">
+            <h3 class="timeline-title">学院发展历程</h3>
+            <div class="timeline">
+              <div class="timeline-item" data-delay="0">
+                <div class="timeline-year">1986</div>
+                <div class="timeline-text">南京中医学院护理教育正式起步</div>
+              </div>
+              <div class="timeline-item" data-delay="1">
+                <div class="timeline-year">2000</div>
+                <div class="timeline-text">开始本科层次护理人才培养</div>
+              </div>
+              <div class="timeline-item" data-delay="2">
+                <div class="timeline-year">2003</div>
+                <div class="timeline-text">获批护理学硕士学位授权点</div>
+              </div>
+              <div class="timeline-item" data-delay="3">
+                <div class="timeline-year">2006</div>
+                <div class="timeline-text">获批护理学一级学科硕士点</div>
+              </div>
+              <div class="timeline-item" data-delay="4">
+                <div class="timeline-year">2009</div>
+                <div class="timeline-text">开始博士培养 · 获批国家中医药管理局重点学科</div>
+              </div>
+              <div class="timeline-item" data-delay="5">
+                <div class="timeline-year">2010</div>
+                <div class="timeline-text">获批江苏省高等学校优势学科</div>
+              </div>
+              <div class="timeline-item" data-delay="6">
+                <div class="timeline-year">2018</div>
+                <div class="timeline-text">获批护理学一级学科博士点</div>
+              </div>
+              <div class="timeline-item" data-delay="7">
+                <div class="timeline-year">2023</div>
+                <div class="timeline-text">获批博士后科研流动站 · 获省先进集体</div>
+              </div>
+              <div class="timeline-item" data-delay="8">
+                <div class="timeline-year">2024</div>
+                <div class="timeline-text">获批国家中医药管理局高水平中医药重点学科</div>
+              </div>
+            </div>
+            <div class="timeline-stats">
+              <div class="timeline-stat">
+                <div class="num" data-target="40">0</div>
+                <div class="txt">办学历程(年)</div>
+              </div>
+              <div class="timeline-stat">
+                <div class="num" data-target="9">0</div>
+                <div class="txt">里程碑节点</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 中列 52%（主舞台） ===== -->
+        <div class="center-column">
+          <div class="feature-main glass-card fade-in">
+            <div class="corner-deco corner-tl"></div>
+            <div class="corner-deco corner-tr"></div>
+            <div class="corner-deco corner-bl"></div>
+            <div class="corner-deco corner-br"></div>
+
+            <div class="feature-header">
+              <h2>四秩芳华 · 中医药护理教育标杆</h2>
+              <p>南京中医药大学护理学院始建于1986年，历经40年发展，已形成"本科—硕士—博士—博士后"完整人才培养体系。护理学专业为国家级一流本科专业建设点，拥有9门国家级课程，累计获批国家自然科学基金29项，是国内中医药护理教育的重要基地。</p>
+            </div>
+
+            <div class="feature-tags">
+              <span class="feature-tag">
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                国家级一流专业
+              </span>
+              <span class="feature-tag">
+                <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+                9门国家级课程
+              </span>
+              <span class="feature-tag tcm-tag">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                中医护理特色方向
+              </span>
+              <span class="feature-tag">
+                <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+                国家中医药管理局重点学科
+              </span>
+              <span class="feature-tag">
+                <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+                本硕博后全层次培养
+              </span>
+            </div>
+
+            <!-- 成果徽章卡 6个 -->
+            <div class="achievements">
+              <div class="achievement-card" data-delay="0">
+                <div class="achievement-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <div class="achievement-title">国家级一流本科专业</div>
+                <div class="achievement-desc">护理学专业获批建设点</div>
+                <span class="achievement-badge">国家级</span>
+              </div>
+
+              <div class="achievement-card" data-delay="1">
+                <div class="achievement-icon">
+                  <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+                </div>
+                <div class="achievement-title">国家级课程</div>
+                <div class="achievement-desc">含一流课程、精品课程等9门</div>
+                <span class="achievement-badge">9门课程</span>
+              </div>
+
+              <div class="achievement-card" data-delay="2">
+                <div class="achievement-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+                </div>
+                <div class="achievement-title">国家中医药管理局重点学科</div>
+                <div class="achievement-desc">2009年获批，2024年升格高水平</div>
+                <span class="achievement-badge">重点学科</span>
+              </div>
+
+              <div class="achievement-card" data-delay="3">
+                <div class="achievement-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                </div>
+                <div class="achievement-title">博士后科研流动站</div>
+                <div class="achievement-desc">2023年获批护理学博士后站</div>
+                <span class="achievement-badge">学科建设</span>
+              </div>
+
+              <div class="achievement-card" data-delay="4">
+                <div class="achievement-icon">
+                  <svg viewBox="0 0 24 24"><path d="M7 11H5v2h2v-2zm12-4h-1V2h-2v2H8V2H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/></svg>
+                </div>
+                <div class="achievement-title">国家自然科学基金</div>
+                <div class="achievement-desc">累计获批29项</div>
+                <span class="achievement-badge">29项</span>
+              </div>
+
+              <div class="achievement-card" data-delay="5">
+                <div class="achievement-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <div class="achievement-title">江苏省高等学校优势学科</div>
+                <div class="achievement-desc">2010年获批</div>
+                <span class="achievement-badge">省级荣誉</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 右列 24% ===== -->
+        <div class="right-column">
+          <!-- 下设机构 -->
+          <div class="portrait-card glass-card fade-in">
+            <h4 class="portrait-title">
+              <svg viewBox="0 0 24 24"><path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"/></svg>
+              下设机构
+            </h4>
+            <div class="portrait-grid">
+              <div class="portrait-item">
+                <div class="num" data-target="4">0</div>
+                <div class="label">学系</div>
+              </div>
+              <div class="portrait-item">
+                <div class="num" data-target="8">0</div>
+                <div class="label">教研室</div>
+              </div>
+              <div class="portrait-item">
+                <div class="num" data-target="2">0</div>
+                <div class="label">实验中心</div>
+              </div>
+              <div class="portrait-item">
+                <div class="num" data-target="1">0</div>
+                <div class="label">研究所</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 师资队伍结构 -->
+          <div class="portrait-card glass-card fade-in fade-in-delay-1">
+            <h4 class="portrait-title">
+              <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+              师资结构
+            </h4>
+            <div class="portrait-grid">
+              <div class="portrait-item">
+                <div class="num">73.1<small>%</small></div>
+                <div class="label">专任教师占比</div>
+              </div>
+              <div class="portrait-item">
+                <div class="num">12.3<small>%</small></div>
+                <div class="label">教授占比</div>
+              </div>
+              <div class="portrait-item">
+                <div class="num">49.1<small>%</small></div>
+                <div class="label">副教授占比</div>
+              </div>
+              <div class="portrait-item">
+                <div class="num">38.6<small>%</small></div>
+                <div class="label">讲师及其他</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 学生结构 -->
+          <div class="portrait-card glass-card fade-in fade-in-delay-2">
+            <h4 class="portrait-title">
+              <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+              学生结构
+            </h4>
+            <div class="portrait-grid">
+              <div class="portrait-item">
+                <div class="num">78.4<small>%</small></div>
+                <div class="label">本科占比</div>
+              </div>
+              <div class="portrait-item">
+                <div class="num">21.6<small>%</small></div>
+                <div class="label">研究生占比</div>
+              </div>
+              <div class="portrait-item">
+                <div class="num" data-target="4">0</div>
+                <div class="label">培养层次</div>
+              </div>
+              <div class="portrait-item">
+                <div class="num" data-target="40">0</div>
+                <div class="label">年办学历程</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 学科建设荣誉 -->
+          <div class="portrait-card glass-card fade-in fade-in-delay-3">
+            <h4 class="portrait-title">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              学科建设荣誉
+            </h4>
+            <div class="tag-matrix">
+              <span class="tag-item highlight">国家高水平重点学科</span>
+              <span class="tag-item">省优势学科</span>
+              <span class="tag-item">国家局重点学科</span>
+              <span class="tag-item">省先进集体</span>
+              <span class="tag-item">一级学科博士点</span>
+              <span class="tag-item">博士后流动站</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== ④ 底部导航区 ===== -->
+      <nav class="bottom-nav">
+        <div class="nav-card glass-card fade-in" onclick="location.href='party.html'">
+          <div class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+          </div>
+          <div class="nav-title">党建引领</div>
+          <div class="nav-desc">思政育人 · 组织建设</div>
+        </div>
+
+        <div class="nav-card glass-card fade-in fade-in-delay-1" onclick="location.href='teaching.html'">
+          <div class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>
+          </div>
+          <div class="nav-title">教学建设</div>
+          <div class="nav-desc">课程体系 · 教学改革</div>
+        </div>
+
+        <div class="nav-card glass-card fade-in fade-in-delay-2" onclick="location.href='student.html'">
+          <div class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          </div>
+          <div class="nav-title">育人成效</div>
+          <div class="nav-desc">学生成长 · 就业质量</div>
+        </div>
+
+        <div class="nav-card glass-card fade-in fade-in-delay-3" onclick="location.href='research.html'">
+          <div class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="M7 11H5v2h2v-2zm12-4h-1V2h-2v2H8V2H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/></svg>
+          </div>
+          <div class="nav-title">科研创新</div>
+          <div class="nav-desc">项目成果 · 学术交流</div>
+        </div>
+
+        <div class="nav-card glass-card fade-in fade-in-delay-4" onclick="location.href='faculty.html'">
+          <div class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+          </div>
+          <div class="nav-title">师资发展</div>
+          <div class="nav-desc">人才引培 · 团队建设</div>
+        </div>
+
+        <div class="nav-card glass-card fade-in fade-in-delay-5" onclick="location.href='lab.html'">
+          <div class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="M13 2v2h-2V2H9v2H7c-1.1 0-2 .9-2 2v3h2V6h2v3h2V6h2v3h2V6h2v3h2V6c0-1.1-.9-2-2-2h-2V2h-2zm6 9H5c-1.1 0-2 .9-2 2v7c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-7c0-1.1-.9-2-2-2zm-7 4h-2v-2h2v2zm4 0h-2v-2h2v2z"/></svg>
+          </div>
+          <div class="nav-title">实验教学品牌</div>
+          <div class="nav-desc">平台建设 · 实践创新</div>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

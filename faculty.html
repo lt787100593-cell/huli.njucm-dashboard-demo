@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>南京中医药大学护理学院 - 师资建设专题</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard-wrapper">
+    <div class="dashboard">
+      <div class="deco-ring deco-ring-1"></div>
+      <div class="deco-ring deco-ring-2"></div>
+      <div class="data-notice">* 页面数据为模拟数据，仅供原型演示</div>
+
+      <!-- ═══════════ ① 页头区 ═══════════ -->
+      <header class="header">
+        <div class="header-left">
+          <div class="college-logo">
+            <svg viewBox="0 0 48 48" width="48" height="48">
+              <circle cx="24" cy="24" r="22" fill="none" stroke="#7DB7E8" stroke-width="1.5"/>
+              <text x="24" y="20" text-anchor="middle" fill="#E8F3FF" font-size="11" font-weight="600">护理</text>
+              <text x="24" y="34" text-anchor="middle" fill="#7DB7E8" font-size="8">学院</text>
+            </svg>
+          </div>
+          <div class="header-title-group">
+            <span class="college-name">南京中医药大学 · 护理学院</span>
+            <h1 class="main-title">师资发展 ｜ 师资建设专题</h1>
+            <div class="header-tags">
+              <span class="ht-tag">高层次人才</span>
+              <span class="ht-tag">梯队建设</span>
+              <span class="ht-tag">博士化</span>
+              <span class="ht-tag">国际化</span>
+              <span class="ht-tag">团队建设</span>
+            </div>
+          </div>
+        </div>
+        <div class="header-right">
+          <span class="header-subtitle">高层次人才引领的高质量教师队伍建设</span>
+          <span class="datetime" id="datetime"></span>
+        </div>
+      </header>
+
+      <!-- ═══════════ ② 顶部指标卡区 ═══════════ -->
+      <section class="kpi-section kpi-6">
+        <div class="kpi-card glass-card fade-in">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
+            <span class="label">专任教师</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="57">0</span><span class="unit">人</span></div>
+          <div class="trend">护理学院师资队伍</div>
+        </div>
+        <div class="kpi-card glass-card fade-in fade-in-delay-1">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+            <span class="label">高级职称占比</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="61.4">0</span><span class="unit">%</span></div>
+          <div class="trend">教授+副教授35人</div>
+        </div>
+        <div class="kpi-card glass-card fade-in fade-in-delay-2">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg></div>
+            <span class="label">博士学位教师</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="38">0</span><span class="unit">人</span><span class="kpi-sub">66.7%</span></div>
+          <div class="trend">博士化率持续提升</div>
+        </div>
+        <div class="kpi-card glass-card fade-in fade-in-delay-3">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg></div>
+            <span class="label">海外经历教师</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="21">0</span><span class="unit">人</span><span class="kpi-sub">36.8%</span></div>
+          <div class="trend">国际化视野拓展</div>
+        </div>
+        <div class="kpi-card glass-card fade-in fade-in-delay-4">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon icon-honor"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></div>
+            <span class="label">美国护理科学院院士</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="2">0</span><span class="unit">人</span></div>
+          <div class="trend">国际最高学术荣誉</div>
+        </div>
+        <div class="kpi-card glass-card fade-in fade-in-delay-5">
+          <div class="kpi-top-bar"></div>
+          <div class="icon-wrapper">
+            <div class="icon icon-honor"><svg viewBox="0 0 24 24"><path d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94.63 1.5 1.98 2.63 3.61 2.96V19H7v2h10v-2h-4v-3.1c1.63-.33 2.98-1.46 3.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2z"/></svg></div>
+            <span class="label">江苏省教学名师</span>
+          </div>
+          <div class="kpi-value"><span class="value" data-target="2">0</span><span class="unit">人</span></div>
+          <div class="trend">省级教学最高荣誉</div>
+        </div>
+      </section>
+
+      <!-- ═══════════ ③ 主体三列区 ═══════════ -->
+      <section class="hr-body">
+        <!-- ═══ 左列：队伍画像区 ═══ -->
+        <div class="hr-left">
+          <!-- 年龄与外校学缘结构 -->
+          <div class="hr-card glass-card fade-in">
+            <h3 class="card-title">年龄与外校学缘结构</h3>
+            <div class="duo-ring-chart">
+              <div class="drc-item">
+                <svg viewBox="0 0 80 80" class="drc-svg">
+                  <circle cx="40" cy="40" r="30" fill="none" stroke="rgba(121,183,232,0.12)" stroke-width="8"/>
+                  <circle cx="40" cy="40" r="30" fill="none" stroke="#2A8CCF" stroke-width="8" stroke-dasharray="102 86" stroke-linecap="round" transform="rotate(-90 40 40)"/>
+                  <text x="40" y="38" text-anchor="middle" fill="#E8F3FF" font-size="12" font-weight="700">54.4%</text>
+                  <text x="40" y="50" text-anchor="middle" fill="#A9C6EA" font-size="7">占比</text>
+                </svg>
+                <span class="drc-label">青年教师占比</span>
+              </div>
+              <div class="drc-item">
+                <svg viewBox="0 0 80 80" class="drc-svg">
+                  <circle cx="40" cy="40" r="30" fill="none" stroke="rgba(121,183,232,0.12)" stroke-width="8"/>
+                  <circle cx="40" cy="40" r="30" fill="none" stroke="#4ECDC4" stroke-width="8" stroke-dasharray="113 75" stroke-linecap="round" transform="rotate(-90 40 40)"/>
+                  <text x="40" y="38" text-anchor="middle" fill="#E8F3FF" font-size="12" font-weight="700">60%</text>
+                  <text x="40" y="50" text-anchor="middle" fill="#A9C6EA" font-size="7">占比</text>
+                </svg>
+                <span class="drc-label">外校学缘占比</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 职称结构 -->
+          <div class="hr-card glass-card fade-in fade-in-delay-1">
+            <h3 class="card-title">职称结构</h3>
+            <div class="title-bar-chart">
+              <div class="tbc-row">
+                <span class="tbc-label">教授</span>
+                <div class="tbc-track"><div class="tbc-fill prof" style="width:12%"></div></div>
+                <span class="tbc-pct">12%</span>
+              </div>
+              <div class="tbc-row">
+                <span class="tbc-label">副教授</span>
+                <div class="tbc-track"><div class="tbc-fill assoc" style="width:49%"></div></div>
+                <span class="tbc-pct">49%</span>
+              </div>
+              <div class="tbc-row">
+                <span class="tbc-label">讲师</span>
+                <div class="tbc-track"><div class="tbc-fill lect" style="width:39%"></div></div>
+                <span class="tbc-pct">39%</span>
+              </div>
+            </div>
+            <div class="title-cards">
+              <div class="tc-item prof"><span class="tc-type">教授</span><span class="tc-num">7人</span></div>
+              <div class="tc-item assoc"><span class="tc-type">副教授</span><span class="tc-num">28人</span></div>
+              <div class="tc-item lect"><span class="tc-type">讲师</span><span class="tc-num">22人</span></div>
+            </div>
+          </div>
+
+          <!-- 年龄梯队 -->
+          <div class="hr-card glass-card fade-in fade-in-delay-2">
+            <h3 class="card-title">年龄梯队</h3>
+            <div class="age-histogram">
+              <div class="ah-group">
+                <div class="ah-bar" style="height:50%"><span class="ah-num">15</span></div>
+                <span class="ah-label">20-30</span>
+              </div>
+              <div class="ah-group">
+                <div class="ah-bar" style="height:53%"><span class="ah-num">16</span></div>
+                <span class="ah-label">30-40</span>
+              </div>
+              <div class="ah-group">
+                <div class="ah-bar mid" style="height:53%"><span class="ah-num">16</span></div>
+                <span class="ah-label">40-50</span>
+              </div>
+              <div class="ah-group">
+                <div class="ah-bar old" style="height:23%"><span class="ah-num">7</span></div>
+                <span class="ah-label">50-60</span>
+              </div>
+              <div class="ah-group">
+                <div class="ah-bar senior" style="height:10%"><span class="ah-num">3</span></div>
+                <span class="ah-label">60+</span>
+              </div>
+            </div>
+            <div class="ap-summary">青年占优 · 梯队合理</div>
+          </div>
+        </div>
+
+        <!-- ═══ 中列：主视觉舞台 ═══ -->
+        <div class="hr-center">
+          <!-- 上半部分：师资发展体系 -->
+          <div class="hr-card glass-card fade-in hero-main">
+            <h3 class="card-title hero-title">高层次人才引领的师资发展体系</h3>
+            <div class="system-flow">
+              <div class="sf-stage">
+                <div class="sf-header">
+                  <div class="sf-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></div>
+                  <span class="sf-title">高层次人才引领</span>
+                </div>
+                <div class="sf-data">
+                  <div class="sf-data-item">
+                    <span class="sdi-icon">⭐</span>
+                    <span class="sf-item">江苏省"双创博士" <b>6人</b></span>
+                  </div>
+                </div>
+                <p class="sf-desc">高层次人才集聚，形成学科与专业发展引领力量</p>
+              </div>
+              <div class="sf-connector">
+                <div class="sf-line"></div>
+                <svg viewBox="0 0 24 24" class="sf-arrow"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+              </div>
+              <div class="sf-stage">
+                <div class="sf-header">
+                  <div class="sf-icon"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div>
+                  <span class="sf-title">教学科研骨干支撑</span>
+                </div>
+                <div class="sf-data">
+                  <div class="sf-data-item">
+                    <span class="sdi-icon">👨‍🏫</span>
+                    <span class="sf-item">教授 <b>7人</b></span>
+                  </div>
+                  <div class="sf-data-item">
+                    <span class="sdi-icon">👩‍🏫</span>
+                    <span class="sf-item">副教授 <b>28人</b></span>
+                  </div>
+                  <div class="sf-data-item">
+                    <span class="sdi-icon">📚</span>
+                    <span class="sf-item">讲师 <b>22人</b></span>
+                  </div>
+                </div>
+                <p class="sf-desc">职称梯队完整，骨干力量稳固，支撑教学科研任务</p>
+              </div>
+              <div class="sf-connector">
+                <div class="sf-line"></div>
+                <svg viewBox="0 0 24 24" class="sf-arrow"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+              </div>
+              <div class="sf-stage">
+                <div class="sf-header">
+                  <div class="sf-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg></div>
+                  <span class="sf-title">青年教师持续成长</span>
+                </div>
+                <div class="sf-data">
+                  <div class="sf-data-item">
+                    <span class="sdi-icon">🎯</span>
+                    <span class="sf-item">50岁以上 <b>8人</b>（14%）</span>
+                  </div>
+                  <div class="sf-data-item">
+                    <span class="sdi-icon">💪</span>
+                    <span class="sf-item">40-50岁 <b>18人</b>（31.6%）</span>
+                  </div>
+                  <div class="sf-data-item">
+                    <span class="sdi-icon">🌱</span>
+                    <span class="sf-item">40岁以下 <b>31人</b>（54.4%）</span>
+                  </div>
+                </div>
+                <p class="sf-desc">年龄梯队合理，青年储备充足，发展潜力强劲</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 下半部分：成果矩阵 -->
+          <div class="hr-card glass-card fade-in fade-in-delay-2">
+            <h3 class="card-title">高层次人才与团队成果矩阵</h3>
+            <div class="result-grid">
+              <div class="rg-card">
+                <div class="rg-badge nat"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div>
+                <span class="rg-title">教育部课程思政团队</span>
+                <span class="rg-num">1个</span>
+                <span class="rg-desc">课程思政团队彰显育人协同优势</span>
+              </div>
+              <div class="rg-card">
+                <div class="rg-badge prov"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div>
+                <span class="rg-title">省"青蓝工程"团队</span>
+                <span class="rg-num">3个</span>
+                <span class="rg-desc">青蓝团队支撑教学改革持续深化</span>
+              </div>
+              <div class="rg-card">
+                <div class="rg-badge prov"><svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg></div>
+                <span class="rg-title">省哲社优秀团队</span>
+                <span class="rg-num">1个</span>
+                <span class="rg-desc">哲社团队体现交叉研究与学术积累</span>
+              </div>
+              <div class="rg-card concept">
+                <div class="rg-badge concept"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                <span class="rg-title">高层次人才梯队</span>
+                <span class="rg-concept">结构完善</span>
+                <span class="rg-desc">人才梯队呈现多层次协同格局</span>
+              </div>
+              <div class="rg-card concept">
+                <div class="rg-badge concept"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div>
+                <span class="rg-title">教学骨干力量</span>
+                <span class="rg-concept">支撑有力</span>
+                <span class="rg-desc">骨干教师构成学院教学科研中坚</span>
+              </div>
+              <div class="rg-card concept">
+                <div class="rg-badge concept"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg></div>
+                <span class="rg-title">青年发展后劲</span>
+                <span class="rg-concept">持续增强</span>
+                <span class="rg-desc">青年教师成长驱动队伍持续优化</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ═══ 右列：支撑证明区 ═══ -->
+        <div class="hr-right">
+          <!-- 人才品牌亮点 -->
+          <div class="hr-card glass-card fade-in">
+            <h3 class="card-title">人才品牌亮点</h3>
+            <div class="brand-list">
+              <div class="bl-item fellow">
+                <div class="bl-badge"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></div>
+                <span class="bl-title">美国护理科学院院士</span>
+              </div>
+              <div class="bl-item master">
+                <div class="bl-badge"><svg viewBox="0 0 24 24"><path d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94.63 1.5 1.98 2.63 3.61 2.96V19H7v2h10v-2h-4v-3.1c1.63-.33 2.98-1.46 3.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2z"/></svg></div>
+                <span class="bl-title">江苏省教学名师</span>
+              </div>
+              <div class="bl-item talent">
+                <div class="bl-badge"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                <span class="bl-title">江苏省"双创博士"</span>
+              </div>
+              <div class="bl-item team">
+                <div class="bl-badge"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div>
+                <span class="bl-title">青蓝工程人才</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 队伍发展趋势 -->
+          <div class="hr-card glass-card fade-in fade-in-delay-1">
+            <h3 class="card-title">队伍发展趋势</h3>
+            <div class="trend-chart">
+              <svg viewBox="0 0 300 150" class="trend-svg">
+                <!-- 网格 -->
+                <line x1="40" y1="20" x2="280" y2="20" stroke="rgba(121,183,232,0.08)" stroke-width="1"/>
+                <line x1="40" y1="50" x2="280" y2="50" stroke="rgba(121,183,232,0.08)" stroke-width="1"/>
+                <line x1="40" y1="80" x2="280" y2="80" stroke="rgba(121,183,232,0.08)" stroke-width="1"/>
+                <line x1="40" y1="110" x2="280" y2="110" stroke="rgba(121,183,232,0.08)" stroke-width="1"/>
+                <line x1="40" y1="140" x2="280" y2="140" stroke="rgba(121,183,232,0.08)" stroke-width="1"/>
+                <!-- Y轴 -->
+                <text x="35" y="24" text-anchor="end" fill="#A9C6EA" font-size="8">40</text>
+                <text x="35" y="54" text-anchor="end" fill="#A9C6EA" font-size="8">30</text>
+                <text x="35" y="84" text-anchor="end" fill="#A9C6EA" font-size="8">20</text>
+                <text x="35" y="114" text-anchor="end" fill="#A9C6EA" font-size="8">10</text>
+                <text x="35" y="144" text-anchor="end" fill="#A9C6EA" font-size="8">0</text>
+                <!-- 专任教师线（蓝色） -->
+                <polyline points="48,104 108,92 168,76 228,64 288,64" fill="none" stroke="#2A8CCF" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="48" cy="104" r="3" fill="#2A8CCF"/>
+                <circle cx="108" cy="92" r="3" fill="#2A8CCF"/>
+                <circle cx="168" cy="76" r="3" fill="#2A8CCF"/>
+                <circle cx="228" cy="64" r="3" fill="#2A8CCF"/>
+                <circle cx="288" cy="64" r="3" fill="#2A8CCF"/>
+                <!-- 博士学位线（浅蓝） -->
+                <polyline points="48,122 108,110 168,94 228,82 288,72" fill="none" stroke="#7DB7E8" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="48" cy="122" r="3" fill="#7DB7E8"/>
+                <circle cx="108" cy="110" r="3" fill="#7DB7E8"/>
+                <circle cx="168" cy="94" r="3" fill="#7DB7E8"/>
+                <circle cx="228" cy="82" r="3" fill="#7DB7E8"/>
+                <circle cx="288" cy="72" r="3" fill="#7DB7E8"/>
+                <!-- 省级以上人才线（青色） -->
+                <polyline points="48,138 108,132 168,122 228,108 288,98" fill="none" stroke="#4ECDC4" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="48" cy="138" r="3" fill="#4ECDC4"/>
+                <circle cx="108" cy="132" r="3" fill="#4ECDC4"/>
+                <circle cx="168" cy="122" r="3" fill="#4ECDC4"/>
+                <circle cx="228" cy="108" r="3" fill="#4ECDC4"/>
+                <circle cx="288" cy="98" r="3" fill="#4ECDC4"/>
+                <!-- X轴 -->
+                <text x="48" y="148" text-anchor="middle" fill="#A9C6EA" font-size="8">2020</text>
+                <text x="108" y="148" text-anchor="middle" fill="#A9C6EA" font-size="8">2021</text>
+                <text x="168" y="148" text-anchor="middle" fill="#A9C6EA" font-size="8">2022</text>
+                <text x="228" y="148" text-anchor="middle" fill="#A9C6EA" font-size="8">2023</text>
+                <text x="288" y="148" text-anchor="middle" fill="#A9C6EA" font-size="8">2024</text>
+              </svg>
+            </div>
+            <div class="trend-legend">
+              <span class="tl-item"><span class="tl-dot" style="background:#2A8CCF"></span>专任教师</span>
+              <span class="tl-item"><span class="tl-dot" style="background:#7DB7E8"></span>博士学位</span>
+              <span class="tl-item"><span class="tl-dot" style="background:#4ECDC4"></span>省级以上人才</span>
+            </div>
+          </div>
+
+          <!-- 结构优化特征 -->
+          <div class="hr-card glass-card fade-in fade-in-delay-2">
+            <h3 class="card-title">结构优化特征</h3>
+            <div class="quality-bars">
+              <div class="qb-row">
+                <span class="qb-label">高级职称</span>
+                <div class="qb-track"><div class="qb-fill" style="width:61.4%"></div></div>
+                <span class="qb-val">61.4%</span>
+              </div>
+              <div class="qb-row">
+                <span class="qb-label">博士学位</span>
+                <div class="qb-track"><div class="qb-fill doc" style="width:66.7%"></div></div>
+                <span class="qb-val">66.7%</span>
+              </div>
+              <div class="qb-row">
+                <span class="qb-label">海外经历</span>
+                <div class="qb-track"><div class="qb-fill intl" style="width:36.8%"></div></div>
+                <span class="qb-val">36.8%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════ ④ 底部导航 ═══════════ -->
+      <nav class="bottom-nav">
+        <div class="nav-card glass-card fade-in" onclick="location.href='party.html'">
+          <div class="nav-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></div>
+          <div class="nav-title">党建引领</div>
+          <div class="nav-desc">思政育人 · 组织建设</div>
+        </div>
+        <div class="nav-card glass-card fade-in fade-in-delay-1" onclick="location.href='teaching.html'">
+          <div class="nav-icon"><svg viewBox="0 0 24 24"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg></div>
+          <div class="nav-title">教学建设</div>
+          <div class="nav-desc">课程体系 · 教学改革</div>
+        </div>
+        <div class="nav-card glass-card fade-in fade-in-delay-2" onclick="location.href='student.html'">
+          <div class="nav-icon"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div>
+          <div class="nav-title">育人成效</div>
+          <div class="nav-desc">学生成长 · 就业质量</div>
+        </div>
+        <div class="nav-card glass-card fade-in fade-in-delay-3" onclick="location.href='research.html'">
+          <div class="nav-icon"><svg viewBox="0 0 24 24"><path d="M7 11H5v2h2v-2zm12-4h-1V2h-2v2H8V2H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/></svg></div>
+          <div class="nav-title">科研创新</div>
+          <div class="nav-desc">项目成果 · 学术交流</div>
+        </div>
+        <div class="nav-card glass-card fade-in fade-in-delay-4 nav-active">
+          <div class="nav-icon"><svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
+          <div class="nav-title">师资发展</div>
+          <div class="nav-desc">人才引培 · 团队建设</div>
+        </div>
+        <div class="nav-card glass-card fade-in fade-in-delay-5" onclick="location.href='lab.html'">
+          <div class="nav-icon"><svg viewBox="0 0 24 24"><path d="M13 2v2h-2V2H9v2H7c-1.1 0-2 .9-2 2v3h2V6h2v3h2V6h2v3h2V6h2v3h2V6c0-1.1-.9-2-2-2h-2V2h-2zm6 9H5c-1.1 0-2 .9-2 2v7c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-7c0-1.1-.9-2-2-2zm-7 4h-2v-2h2v2zm4 0h-2v-2h2v2z"/></svg></div>
+          <div class="nav-title">实验教学品牌</div>
+          <div class="nav-desc">平台建设 · 实践创新</div>
+        </div>
+      </nav>
+
+      <a href="index.html" class="back-link">
+        <svg viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+        返回总览
+      </a>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
